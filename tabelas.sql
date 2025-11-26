@@ -1,4 +1,4 @@
-create database JPWEB
+
 CREATE TABLE [dbo].[Aluno](
 	[Id] [int] IDENTITY(1,1) NOT NULL,
 	[Nome] [varchar](50) NOT NULL,
